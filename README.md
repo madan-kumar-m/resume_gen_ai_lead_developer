@@ -1,6 +1,7 @@
 # M. Madan Kumar
 
 **Senior Full-Stack & GenAI Developer · Bengaluru, India**
+**Native - Theni(dt) Tamilnadu**
 
 I’m a full-stack developer with 8+ years of software development experience. I build enterprise applications with Laravel, Python and FastAPI, and develop web interfaces with Vue.js, Nuxt.js and React. My GenAI work includes integrating LLM APIs and building retrieval-augmented generation (RAG) pipelines and agentic workflows for business automation.
 
